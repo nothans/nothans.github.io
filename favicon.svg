@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- After the nothans.com symbol (a half gear with circuit traces), cut down to shapes that read at 16 px. -->
+  <rect width="64" height="64" rx="14" fill="#252525"/>
+  <g fill="#F7A93B">
+    <path d="M30 15 A17 17 0 0 0 30 49 Z"/>
+    <rect x="23" y="8" width="7" height="8" rx="1.5"/>
+    <rect x="23" y="48" width="7" height="8" rx="1.5"/>
+    <rect x="6" y="28.5" width="8" height="7" rx="1.5"/>
+    <rect x="12.9" y="14.9" width="8" height="8" rx="1.5" transform="rotate(45 16.9 18.9)"/>
+    <rect x="12.9" y="41.1" width="8" height="8" rx="1.5" transform="rotate(45 16.9 45.1)"/>
+  </g>
+  <circle cx="30" cy="32" r="4" fill="#252525"/>
+  <g fill="none" stroke="#E8E8E8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="33,22 40,22 45,15.5"/>
+    <line x1="33" y1="32" x2="44" y2="32"/>
+    <polyline points="33,42 40,42 45,48.5"/>
+  </g>
+  <circle cx="49" cy="13" r="5.5" fill="#FF5A52"/>
+  <circle cx="50" cy="32" r="5.5" fill="#3BA0F0"/>
+  <circle cx="49" cy="51" r="5.5" fill="#5BD15B"/>
+</svg>
