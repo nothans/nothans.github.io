@@ -1,0 +1,106 @@
+/* nothans.github.io: the NotHans house style. Charcoal ground, white Oxygen, NotHans Blue for shapes,
+   and one live accent: the current CheerLights color, set by app.js as --live. */
+@font-face {
+  font-family: "CheerLights Pixel";
+  src: url("fonts/CheerLightsPixel-Regular.woff2") format("woff2");
+  font-display: block;
+}
+:root {
+  --bg: #252525;
+  --panel: #2d2d2d;
+  --line: #3d3d3d;
+  --ink: #f2f2f2;
+  --muted: #bdbdbd;
+  --link: #6cc0e6;
+  --blue: #1585b5;
+  --live: #1585b5;
+  --on-live: #ffffff;
+  --ease: cubic-bezier(.2, 0, 0, 1);
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--ink); }
+body { margin: 0; font: 400 18px/1.6 Oxygen, "Segoe UI", system-ui, sans-serif; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: 12px; top: -60px; background: var(--ink); color: var(--bg); padding: 8px 14px; z-index: 2; }
+.skip:focus { top: 12px; }
+h2 { font-size: 30px; line-height: 1.2; margin: 0 0 20px; letter-spacing: -0.01em; }
+section { margin-block: 72px; }
+code { font: 600 0.9em/1 ui-monospace, "Cascadia Mono", Consolas, monospace; background: var(--panel); padding: 2px 6px; border-radius: 3px; }
+
+/* Hero */
+.hero { padding-bottom: 8px; }
+.lights { overflow: hidden; white-space: nowrap; line-height: 1; padding-top: 6px; }
+.lights span { font: 48px/1 "CheerLights Pixel", monospace; color: var(--live); transition: color 600ms var(--ease); display: block; }
+.icons { display: block; width: 100%; max-width: 640px; height: auto; color: var(--blue); margin: 36px 0 32px; }
+h1 { font-size: clamp(44px, 9vw, 104px); line-height: 1; letter-spacing: -0.025em; margin: 0; }
+.bars { display: flex; gap: 10px; margin: 26px 0 30px; }
+.bars span { height: 14px; background: var(--blue); }
+.bars span:nth-child(1) { width: 200px; } .bars span:nth-child(2) { width: 80px; } .bars span:nth-child(3) { width: 40px; }
+.intro { max-width: 760px; font-size: 21px; }
+.intro p { margin: 0 0 12px; }
+
+/* The live CheerLights color */
+.live { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 0; border: 1px solid var(--line); }
+.swatch { background: var(--live); color: var(--on-live); padding: 32px; min-height: 240px; display: flex; flex-direction: column; justify-content: flex-end; transition: background-color 600ms var(--ease), color 600ms var(--ease); }
+.swatch .now { margin: 0 0 8px; font-weight: 700; }
+.swatch .name { margin: 0; font: 64px/1 "CheerLights Pixel", monospace; overflow-wrap: anywhere; }
+.live-text { padding: 28px 32px; }
+.live-text p { margin: 0 0 16px; }
+.source { color: var(--muted); font-size: 15px; margin: 0 !important; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
+.button { display: inline-block; background: #106b92; color: #ffffff; text-decoration: none; font-weight: 700; padding: 10px 18px; border-radius: 4px; }
+.button:hover { background: #0d5878; color: #ffffff; }
+
+/* Featured cards */
+.featured { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+@media (max-width: 1000px) { .featured { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.card h3 { font-size: 20px; margin: 14px 0 6px; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.card p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.55; }
+.card .pic { display: block; }
+.card img { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 4px; image-rendering: auto; }
+
+/* Link lists: each row is one link, with a bar on its left in the live color */
+.lede { color: var(--muted); margin: -8px 0 20px; }
+.links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+.links li { border-top: 1px solid var(--line); }
+.links a { display: grid; gap: 2px; padding: 16px 0 16px 18px; text-decoration: none; color: var(--muted); border-left: 4px solid transparent; transition: border-color 200ms var(--ease); height: 100%; }
+.links a:hover, .links a:focus-visible { border-left-color: var(--live); }
+.links strong { color: var(--ink); font-size: 19px; }
+.links a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.links em { font-style: normal; font-size: 14px; color: var(--link); }
+
+/* Posts */
+.posts ol { list-style: none; margin: 0 0 24px; padding: 0; }
+.posts li { border-top: 1px solid var(--line); padding: 14px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; }
+.posts li a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.posts li a:hover { text-decoration: underline; }
+.posts time { color: var(--muted); font-size: 15px; white-space: nowrap; }
+
+.foot { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); }
+.foot p { margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.foot .small { font-size: 15px; display: block; }
+
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  section { margin-block: 56px; }
+  .icons { margin: 28px 0 24px; }
+  .intro { font-size: 18px; }
+  .live { grid-template-columns: 1fr; }
+  .swatch { min-height: 180px; padding: 24px; }
+  .swatch .name { font-size: 48px; }
+  .live-text { padding: 24px; }
+  .featured { gap: 22px 16px; }
+  .links { grid-template-columns: 1fr; }
+  .card h3 { font-size: 18px; margin-top: 10px; }
+  .card p { font-size: 15px; }
+  .lights span { font-size: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

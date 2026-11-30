@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hans Scharler</title>
+<meta name="description" content="Hans Scharler's projects: CheerLights, CABLE 82, browser tools, and games, with the live CheerLights color.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the projects</a>
+
+<header class="hero">
+  <div class="lights" aria-hidden="true"><span id="string"></span></div>
+  <div class="wrap">
+    <svg class="icons" viewBox="0 0 1000 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <defs>
+        <g id="robot">
+          <line x1="32" y1="18" x2="32" y2="9"/><circle cx="32" cy="7" r="3" fill="currentColor"/>
+          <rect x="12" y="18" width="40" height="32" rx="7"/>
+          <circle cx="24" cy="32" r="4" fill="currentColor"/><circle cx="40" cy="32" r="4" fill="currentColor"/>
+          <line x1="25" y1="42" x2="39" y2="42"/>
+          <line x1="6" y1="30" x2="6" y2="38"/><line x1="58" y1="30" x2="58" y2="38"/>
+        </g>
+        <g id="wifi">
+          <path d="M8 26 Q32 4 56 26"/><path d="M16 35 Q32 20 48 35"/><path d="M24 44 Q32 37 40 44"/>
+          <circle cx="32" cy="52" r="3.5" fill="currentColor"/>
+        </g>
+        <g id="sensor">
+          <path d="M26 40 V14 a6 6 0 0 1 12 0 V40"/><circle cx="32" cy="47" r="9"/>
+          <line x1="32" y1="22" x2="32" y2="44"/>
+          <line x1="44" y1="16" x2="50" y2="16"/><line x1="44" y1="24" x2="50" y2="24"/><line x1="44" y1="32" x2="50" y2="32"/>
+        </g>
+        <g id="chart">
+          <path d="M8 8 V56 H58"/>
+          <rect x="16" y="38" width="8" height="12"/><rect x="30" y="28" width="8" height="22"/><rect x="44" y="16" width="8" height="34"/>
+        </g>
+        <g id="light">
+          <path d="M24 42 C14 34 14 12 32 8 C50 12 50 34 40 42 Z"/>
+          <line x1="24" y1="49" x2="40" y2="49"/><line x1="27" y1="56" x2="37" y2="56"/>
+          <path d="M28 30 L32 36 L36 30"/>
+        </g>
+        <g id="ainet">
+          <line x1="10" y1="16" x2="32" y2="12"/><line x1="10" y1="16" x2="32" y2="32"/><line x1="10" y1="48" x2="32" y2="32"/>
+          <line x1="10" y1="48" x2="32" y2="52"/><line x1="32" y1="12" x2="54" y2="32"/><line x1="32" y1="32" x2="54" y2="32"/>
+          <line x1="32" y1="52" x2="54" y2="32"/><line x1="10" y1="16" x2="32" y2="52"/><line x1="10" y1="48" x2="32" y2="12"/>
+          <circle cx="10" cy="16" r="5" fill="#252525"/><circle cx="10" cy="48" r="5" fill="#252525"/>
+          <circle cx="32" cy="12" r="5" fill="#252525"/><circle cx="32" cy="32" r="5" fill="#252525"/><circle cx="32" cy="52" r="5" fill="#252525"/>
+          <circle cx="54" cy="32" r="6" fill="currentColor"/>
+        </g>
+      </defs>
+      <use href="#robot" x="0"/><use href="#wifi" x="187"/><use href="#sensor" x="374"/>
+      <use href="#chart" x="561"/><use href="#light" x="748"/><use href="#ainet" x="936"/>
+    </svg>
+    <h1>Hans Scharler</h1>
+    <div class="bars" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="intro">
+      <p>I'm Hans. I build stuff that connects people and things, then write up what I learned at <a href="https://nothans.com">nothans.com</a>.</p>
+      <p>I co-founded ioBridge, where we made ThingSpeak. In 2011 I started <a href="https://cheerlights.com">CheerLights</a>, so lights all over the world could share one color.</p>
+      <p>These days I'm building with AI agents, writing about community and the agentic web, and still making things light up.</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap live" aria-labelledby="live-title">
+    <div class="swatch" id="swatch">
+      <h2 id="live-title" class="visually-hidden">The CheerLights color right now</h2>
+      <p class="now">Right now, CheerLights is</p>
+      <p class="name" id="name" aria-live="polite">...</p>
+    </div>
+    <div class="live-text">
+      <p>Every CheerLights light in the world shows this color, and anyone can change it.
+      Type <code>/cheerlights</code> and a color on the CheerLights Discord, and watch it change here.</p>
+      <p class="actions">
+        <a class="button" href="https://cheerlights.com/discord">Change the color</a>
+        <a href="https://cheerlights.com">Build a light</a>
+        <a href="https://cheerlights.github.io/">Watch it live</a>
+      </p>
+      <p class="source" id="source">Connecting to CheerLights...</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="featured-title">
+    <h2 id="featured-title">Featured</h2>
+    <div class="featured">
+      <article class="card">
+        <a href="https://github.com/cheerlights" class="pic"><picture><source srcset="images/card-cheerlights.png" media="(prefers-reduced-motion: reduce)"><img src="images/card-cheerlights.gif" width="400" height="400" alt="An LED board spelling CheerLights under a string of lights, sweeping through the CheerLights colors"></picture></a>
+        <h3><a href="https://github.com/cheerlights">CheerLights</a></h3>
+        <p>One color, shared by lights everywhere since 2011. Change it on the <a href="https://cheerlights.com/discord">Discord</a>, or build a light that follows it.</p>
+      </article>
+      <article class="card">
+        <a href="https://github.com/nothans/cable-82" class="pic"><picture><source srcset="images/card-cable-82.png" media="(prefers-reduced-motion: reduce)"><img src="images/card-cable-82.gif" width="400" height="400" alt="A TV flipping between CABLE 82 channels: the bulletin board, the CABLEVUE guide, and Jarvis, with static between"></picture></a>
+        <h3><a href="https://github.com/nothans/cable-82">CABLE 82</a></h3>
+        <p>Your own 1982-style cable channel on a Raspberry Pi, with a bulletin board, a guide, and Jarvis the host. <a href="https://nothans.com/tag/cable-82">The story so far</a>.</p>
+      </article>
+      <article class="card">
+        <a href="https://github.com/nothans/abode101" class="pic"><picture><source srcset="images/card-abode101.png" media="(prefers-reduced-motion: reduce)"><img src="images/card-abode101.gif" width="400" height="400" alt="The Abode 101 house drawing itself, then a graph of linked knowledge inside it"></picture></a>
+        <h3><a href="https://github.com/nothans/abode101">Abode 101</a></h3>
+        <p>An AI-maintained knowledge base for your house, and a practical way to learn the Open Knowledge Format.</p>
+      </article>
+      <article class="card">
+        <a href="https://github.com/matlab/agent-skills-playground" class="pic"><picture><source srcset="images/card-skills-playground.png" media="(prefers-reduced-motion: reduce)"><img src="images/card-skills-playground.gif" width="400" height="400" alt="A Lorenz attractor tracing itself, then a flock of orange Boids, the playground's two app demos"></picture></a>
+        <h3><a href="https://github.com/matlab/agent-skills-playground">Agent Skills Playground</a></h3>
+        <p>Agent Skills for MATLAB and Simulink work, with demos an agent built, like the Lorenz and Boids apps.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="tools-title">
+    <h2 id="tools-title">Tools that run in your browser</h2>
+    <ul class="links">
+      <li><a href="https://cue.nothans.com/"><strong>Cue</strong><span>Prompt a model about your code, review its changes as a diff, and run Python, JavaScript, and HTML right there.</span><em>cue.nothans.com</em></a></li>
+      <li><a href="https://snap.nothans.com/"><strong>Snap</strong><span>A block diagram simulator. Describe a system and its AI copilot builds the diagram for you.</span><em>snap.nothans.com</em></a></li>
+      <li><a href="https://nothans.github.io/ex-regex/"><strong>ex-regex playground</strong><span>Try my ex-regex Python package without installing anything: find, replace, and extract text by meaning.</span><em>nothans.github.io/ex-regex</em></a></li>
+      <li><a href="https://led-matrix.nothans.com/"><strong>LED Matrix Designer</strong><span>Draw a pattern on an LED matrix and get the Arduino code for it. It starts at 8 by 12, the size of the UNO R4 WiFi's matrix.</span><em>led-matrix.nothans.com</em></a></li>
+      <li><a href="https://iot-debugger.nothans.com/"><strong>IoT Debugger</strong><span>See and chart the data in a ThingSpeak or Adafruit IO channel.</span><em>iot-debugger.nothans.com</em></a></li>
+      <li><a href="https://skystream.nothans.com/"><strong>SkyStream</strong><span>Pick a Bluesky hashtag and watch new posts arrive live.</span><em>skystream.nothans.com</em></a></li>
+      <li><a href="https://nothans.github.io/gameroom-designer/"><strong>Gameroom Designer</strong><span>Plan a game room to scale, with pinball machines, arcade cabinets, furniture, and storage.</span><em>nothans.github.io/gameroom-designer</em></a></li>
+      <li><a href="https://nothans.github.io/plumb/"><strong>Plumb</strong><span>A hackathon judging portal whose results you can check. I built it for DOGFOOD 2026.</span><em>nothans.github.io/plumb</em></a></li>
+      <li><a href="https://nothans.github.io/word-to-md/"><strong>Word to Markdown</strong><span>Paste from Word and get clean Markdown back.</span><em>nothans.github.io/word-to-md</em></a></li>
+    </ul>
+  </section>
+
+  <section class="wrap" aria-labelledby="games-title">
+    <h2 id="games-title">Games and stories</h2>
+    <p class="lede">Some of these come from <a href="https://lightfun.games">LightFun Games</a>, my games label.</p>
+    <ul class="links">
+      <li><a href="https://if.nothans.com/"><strong>Infinite IF</strong><span>Interactive fiction that a language model writes as you play. Pick a place to start and see where it goes.</span><em>if.nothans.com</em></a></li>
+      <li><a href="https://nothans.github.io/VORTXX/"><strong>VORTXX</strong><span>Steer worms through wormholes on rotating 3D surfaces, to a synthwave soundtrack.</span><em>nothans.github.io/VORTXX</em></a></li>
+      <li><a href="https://shoot.nothans.com/"><strong>Shoot</strong><span>A retro shoot 'em up with an arcade mode, a kid mode, and a raw mode.</span><em>shoot.nothans.com</em></a></li>
+      <li><a href="https://nothans.github.io/flapkey/app/index.html"><strong>FlapKey</strong><span>A space shooter where you press the letter on screen to make your ship jump.</span><em>nothans.github.io/flapkey</em></a></li>
+      <li><a href="https://nothans.github.io/typing-meteor/"><strong>Typing Meteor</strong><span>Type the falling words before they hit the ground. Kids practice typing without noticing.</span><em>nothans.github.io/typing-meteor</em></a></li>
+      <li><a href="https://nothans.github.io/alphabet-game/"><strong>Alphabet Asteroids</strong><span>Letters fall as asteroids, and kids type each one to learn the alphabet.</span><em>nothans.github.io/alphabet-game</em></a></li>
+    </ul>
+  </section>
+
+  <section class="wrap posts" aria-labelledby="posts-title">
+    <h2 id="posts-title">Latest posts</h2>
+    <!-- posts:start -->
+    <ol>
+      <li><a href="https://nothans.com/markdown-for-agents-html-for-humans">Claude Code and Artifacts: Markdown for Agents, HTML for Humans</a> <time datetime="2026-11-27">November 27, 2026</time></li>
+      <li><a href="https://nothans.com/stackchan-robot-george-junior">Building a StackChan Robot With My Son: Meet George Junior</a> <time datetime="2026-11-26">November 26, 2026</time></li>
+      <li><a href="https://nothans.com/ai-agents-mcp-server-logs">AI Agents Are Already Looking for MCP on My Blog: Clues From My Server Logs</a> <time datetime="2026-11-24">November 24, 2026</time></li>
+      <li><a href="https://nothans.com/cable-82-welcomes-jarvis-your-on-screen-assistant">CABLE 82 Welcomes Jarvis, Your On-Screen Assistant</a> <time datetime="2026-10-23">October 23, 2026</time></li>
+      <li><a href="https://nothans.com/typesafe-releases-an-update-to-jev-jev-1-14-in-numbers">TypeSafe Releases an Update to Jev: Jev 1.14 in Numbers</a> <time datetime="2026-10-16">October 16, 2026</time></li>
+    </ol>
+    <!-- posts:end -->
+    <p class="actions">
+      <a class="button" href="https://nothans.com/subscribe">Get new posts by email</a>
+      <a href="https://nothans.com">Read every post</a>
+      <a href="https://nothans.com/feed">RSS feed</a>
+    </p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p><a href="https://nothans.com">nothans.com</a> <a href="https://github.com/nothans">GitHub</a> <a href="https://cheerlights.com">CheerLights</a></p>
+  <p class="small">The color above comes live from CheerLights, drawn in <a href="https://github.com/cheerlights/cheerlights-pixel-font">CheerLights Pixel</a>.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
