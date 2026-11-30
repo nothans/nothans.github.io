@@ -65,15 +65,17 @@ h1 { font-size: clamp(44px, 9vw, 104px); line-height: 1; letter-spacing: -0.025e
 .card .pic { display: block; }
 .card img { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 4px; image-rendering: auto; }
 
-/* Link lists: each row is one link, with a bar on its left in the live color */
+/* Link lists: each row has a name, a line, the live page as the main button, and its code as a text link.
+   A bar on the row's left takes the live color while the pointer or focus is in the row. */
 .lede { color: var(--muted); margin: -8px 0 20px; }
 .links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
-.links li { border-top: 1px solid var(--line); }
-.links a { display: grid; gap: 2px; padding: 16px 0 16px 18px; text-decoration: none; color: var(--muted); border-left: 4px solid transparent; transition: border-color 200ms var(--ease); height: 100%; }
-.links a:hover, .links a:focus-visible { border-left-color: var(--live); }
+.links li { border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 2px; padding: 16px 0 18px 18px; color: var(--muted); border-left: 4px solid transparent; transition: border-color 200ms var(--ease); }
+.links li:hover, .links li:focus-within { border-left-color: var(--live); }
 .links strong { color: var(--ink); font-size: 19px; }
-.links a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
-.links em { font-style: normal; font-size: 14px; color: var(--link); }
+.links .acts { margin: auto 0 0; padding-top: 12px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 20px; }
+.links .button { padding: 7px 16px; font-size: 16px; }
+.links .code { color: var(--link); font-size: 16px; text-underline-offset: 3px; }
+.links .code:hover { color: var(--ink); }
 
 /* Posts */
 .posts ol { list-style: none; margin: 0 0 24px; padding: 0; }
